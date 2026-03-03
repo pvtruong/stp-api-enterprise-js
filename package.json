@@ -16,7 +16,7 @@
     "express-session":"latest",
 		"underscore":"latest",
 		"async":"latest",
-		"multer":"0.1.8",
+		"multer":"2.1.0",
 		"request":"latest",
 		"numeral":"latest",
 		"expo-server-sdk": "^3.0.1",
